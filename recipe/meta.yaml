@@ -1,5 +1,5 @@
 {% set name = "menpodetect" %}
-{% set version = "0.7.1" %}
+{% set version = "0.7.2" %}
 # conda-forge builds Python 3.11-3.14, and menpo (>=0.12) needs 3.11; the noarch test
 # environment is solved at python_min
 {% set python_min = "3.11" %}
@@ -9,8 +9,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 5fe2f30e0a79821611b4d5d614c7b72bbe743ee322afda76469cb8a521559bd9
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 6f3588fe6d2e27692153594f30c4aae34ce056847ea23026c69381654580b349
 
 build:
   number: 0
